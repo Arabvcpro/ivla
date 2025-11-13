@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You, Ivla</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #fff8ec, #ffe0b3);
+      color: #4b2e05;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #fff;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #d97706;
+    }
+
+    .hero {
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1606663889138-7e7bfc94a7cf?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+      max-width: 700px;
+      padding: 20px;
+    }
+
+    .hero-content h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .message {
+      padding: 80px 10%;
+    }
+
+    .message h3 {
+      font-size: 2rem;
+      color: #b45309;
+      margin-bottom: 30px;
+    }
+
+    .message p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+
+    .signature {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #92400e;
+    }
+
+    footer {
+      background: #4b2e05;
+      color: #fff3e0;
+      padding: 25px;
+      margin-top: 50px;
+      font-size: 0.95rem;
+    }
+
+    button {
+      background: #d97706;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #b45309;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade {
+      animation: fadeIn 2s ease forwards;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💛 Thank You, Ivla 💛</h1>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content fade">
+      <h2>Thanks for Everything</h2>
+      <p>For your kindness, laughter, and friendship — you mean so much to us.</p>
+      <button onclick="scrollToMessage()">Read Our Message</button>
+    </div>
+  </section>
+
+  <section class="message" id="message">
+    <h3>To Our Wonderful Friend, Ivla</h3>
+    <p>
+      We just wanted to say thank you — for being an amazing person and a wonderful friend.
+      Your presence makes every day brighter, and your friendship means the world to us.
+    </p>
+    <p>
+      Through all the laughs, good times, and memories, we’re truly grateful for you.
+      We couldn’t imagine this friendship without your warmth and positivity.
+    </p>
+    <p class="signature">With love and thanks, <br> Sami & John 💕</p>
+  </section>
+
+  <footer>
+    © 2025 | Made with gratitude and friendship 🌻
+  </footer>
+
+  <script>
+    function scrollToMessage() {
+      document.getElementById('message').scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
